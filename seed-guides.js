@@ -1182,4 +1182,36 @@ module.exports = [
       'Gerçek bir kayakçının "Kayakların kaç santim?" sorusu.',
     ],
   },
+  {
+    title: 'Teknoloji İncelemecisi Nasıl Larplanır?',
+    category: 'İnternet Kültürü',
+    difficulty: 2,
+    summary: 'Telefonu eline al, iki kez kaydır, "Akıcı ama yazılımı ağır" de. Teknoloji incelemecisi olmak için cihaz almana gerek yok; kutu açılışı videoları izlemen yeter.',
+    kit: [
+      'Masada duran bir telefon standı',
+      'Rafta içi boş üç cihaz kutusu (logoları dışarı baksın)',
+      'Ezberlenmiş dört kelime: benchmark, refresh rate, bloatware, ekosistem',
+      'Her cihaza uyan bir "Bir sonraki modeli bekle" cevabı',
+    ],
+    steps: [
+      'Biri hangi telefonu alacağını sorunca önce bütçesini sor. Ne derse desin "O paraya biraz daha ekle" de.',
+      'Arkadaşının telefonunu eline al, iki kez kaydır, ışığa doğru çevir ve sessizce geri ver.',
+      'Her tanıtım etkinliğini izlemiş gibi konuş: "Sunumda bunu çok geçiştirdiler."',
+      'Kamera karşılaştırmasında iki fotoğrafı yan yana koy ve uzun uzun büyüt. Fark göremesen de "Gölgelerde belli oluyor" de.',
+      'Kendi cihazın sorulursa "Şu an geçiş dönemindeyim" de. Bu dönem üç yıl sürebilir.',
+      'Yılbaşı hediyesi soran herkese aynı kulaklığı öner ve "Ses sahnesi çok geniş" de.',
+    ],
+    phrases: [
+      'Kâğıt üstünde iyi ama günlük kullanımda fark ediyorsun.',
+      'Bu fiyata bu işlemci biraz ayıp.',
+      'Benchmark yalan söylemez.',
+      'Ben olsam bir sonraki nesli beklerim.',
+    ],
+    risks: [
+      'Önerdiğin telefonu alan arkadaşının ilk hafta arayıp şarjdan şikayet etmesi.',
+      'Kendi telefonunun ekranındaki çatlağın görülmesi.',
+      'Birinin "Benchmark tam olarak neyi ölçüyor?" diye sorması.',
+      'Bayramda ailenin seni yazıcıyı kurman için çağırması.',
+    ],
+  },
 ];
