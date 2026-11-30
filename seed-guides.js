@@ -1214,4 +1214,36 @@ module.exports = [
       'Bayramda ailenin seni yazıcıyı kurman için çağırması.',
     ],
   },
+  {
+    title: 'Yılbaşı Planı Olan Biri Nasıl Larplanır?',
+    category: 'Diğer',
+    difficulty: 2,
+    summary: 'Aralık başında "Bu sene bir şey yapacağız" de, 31 Aralık akşamı pijamayla koltuğa geç. Yılbaşı planı larpında plan gerekmez; plan hakkında konuşmak yeter.',
+    kit: [
+      'Adı "Yılbaşı" olan, yirmi gündür kimsenin yazmadığı bir mesajlaşma grubu',
+      'Askıda, etiketi hâlâ üzerinde duran pullu bir kıyafet',
+      'Bir dağ evi ilanının ekran görüntüsü',
+      'Geçen yıldan kalma bir havai fişek videosu',
+    ],
+    steps: [
+      'Aralığın ilk haftası "Bu sene evde oturmayacağım" de. Geçen sene de aynısını dediğini herkes hatırlar ama kimse söylemez.',
+      'Gruba üç seçenek at: dağ evi, şehir dışı, bir arkadaşın evi. Oylama başlat ve sonucu hiç açıklama.',
+      'Fiyat sorulduğunda "Daha netleşmedi" de. Netleşmeyecek.',
+      'Planı soranlara "Sürpriz" de. Sürpriz senin için de geçerli.',
+      'Gece yarısından beş dakika önce camdan havai fişek videosu çek ve konum eklemeden paylaş.',
+      '1 Ocak sabahı "Çok yorucu bir geceydi" de. Yalan değil, o kadar dizi izlemek insanı yorar.',
+    ],
+    phrases: [
+      'Bu sene kalabalık değil, samimi bir şey olsun istiyoruz.',
+      'Henüz kesinleşmedi ama büyük ihtimalle şehir dışı.',
+      'Yılbaşını evde geçirmek bana göre değil.',
+      'Biz her yıl farklı bir yerde karşılıyoruz zaten.',
+    ],
+    risks: [
+      'Gruptan birinin "Kaporayı kim atıyor?" diye sorması.',
+      'Paylaştığın havai fişeğin geçen yılın videosu olduğunun anlaşılması.',
+      'Annenin aile grubuna, seni koltukta piyango çekilişi izlerken çektiği fotoğrafı atması.',
+      'Gece yarısı aynı diziyi izlediğinizi söyleyen bir arkadaş.',
+    ],
+  },
 ];
