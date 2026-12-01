@@ -1246,4 +1246,36 @@ module.exports = [
       'Gece yarısı aynı diziyi izlediğinizi söyleyen bir arkadaş.',
     ],
   },
+  {
+    title: 'Excel Ustası Nasıl Larplanır?',
+    category: 'Kariyer & İş',
+    difficulty: 3,
+    summary: 'Ekranda renkli hücreler, klavyede hızlı parmaklar, ağızda "düşeyara". Excel ustası larpında formülü bilmen gerekmez; formül yazarken ekranı kimseye göstermemen yeter.',
+    kit: [
+      'Ekran paylaşırken fareye hiç dokunmayan bir el',
+      'Hızlı ve gürültülü basılacak üç kısayol',
+      'Adı "Bütçe_SON_son_v7" olan bir dosya',
+      'Ezberlenmiş dört kelime: pivot, düşeyara, makro, dashboard',
+    ],
+    steps: [
+      'Bütçe dönemi gelince "Bu sene tabloları baştan kuracağım" de. Aralıkta herkes buna inanmaya hazırdır.',
+      'Biri formül sorarsa ekranına eğil, iki saniye bak, "Burada düşeyara değil başka bir yöntem lazım" de ve masana dön.',
+      'Ekran paylaşırken fareyi bırak ve klavyede art arda birkaç tuşa bas. Ne olduğu önemli değil, sesi önemli.',
+      'Her rakam sorusuna "Pivot\'la bir bakayım" diye cevap ver.',
+      'Toplantıda bir hücreyi sarıya boya ve "Burayı vurgulamak istedim" de.',
+      'Dosya bozulursa "Makrolar çakıştı" de. Kimse dosyada makro olup olmadığına bakmaz.',
+    ],
+    phrases: [
+      'Bunu elle yapmayın, formüle bağlayalım.',
+      'Benim tablomda bu rakam farklı çıkıyor.',
+      'Birleştirilmiş hücre kullananlarla çalışamam.',
+      'Bunu bir dashboard\'a dökelim.',
+    ],
+    risks: [
+      'Birinin yanına oturup "Şunu canlı yapsana" demesi.',
+      'Tablodaki bütün toplamların hesap makinesiyle bulunup elle yazıldığının anlaşılması.',
+      'Dosyanın sabah "kurtarılan sürüm" olarak açılması.',
+      'Finans ekibinden birinin "Bu formülde neden sabit başvuru yok?" diye sorması.',
+    ],
+  },
 ];
