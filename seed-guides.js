@@ -1278,4 +1278,36 @@ module.exports = [
       'Finans ekibinden birinin "Bu formülde neden sabit başvuru yok?" diye sorması.',
     ],
   },
+  {
+    title: 'Pilatesçi Nasıl Larplanır?',
+    category: 'Spor & Sağlık',
+    difficulty: 2,
+    summary: 'Tayt takım, çorap kaymaz, su şişesi pastel. Pilates larpında en zor hareket, dersten önce stüdyonun aynasında çekilen fotoğraftır.',
+    kit: [
+      'Pastel renk, takım tayt ve üst',
+      'Altı kaymaz bir çorap (evde de giy)',
+      'Kocaman, pastel bir su şişesi',
+      'Ezberlenmiş üç kelime: reformer, core, postür',
+    ],
+    steps: [
+      'Her sohbete "Bugün reformer vardı, her yerim tutuldu" diye gir. Tutulan yerin neresi olduğunu söyleme.',
+      'Oturduğun her sandalyede aniden dikleş ve "Postürüme dikkat ediyorum" de.',
+      'Dersten önce stüdyonun aynasında fotoğraf çek. Ders sonrası halini kimse görmesin.',
+      'Spor salonuna gidenlere "Ben artık ağırlık değil kontrol çalışıyorum" de.',
+      'Merdiveni yavaş çık. Sorulursa "Core\'u hissederek çıkıyorum" de.',
+      'Ders paketinin bittiğini kimseye söyleme. Paket hâlâ "devam ediyor."',
+    ],
+    phrases: [
+      'Pilates sanıldığından çok daha zor.',
+      'Her şey nefesle başlıyor.',
+      'Benim hocam çok iyi ama sırası var.',
+      'Bugün core\'um yandı.',
+    ],
+    risks: [
+      'Arkadaşını deneme dersine götürdüğünde hocanın seni de ilk kez görüyormuş gibi karşılaması.',
+      'Makinedeki yayları kendi başına ayarlamanın istenmesi.',
+      'Ayna fotoğrafının arkasında "Deneme dersi ücretsiz" afişinin görünmesi.',
+      'Aylık ücreti soran birine fiyatı söylerken sesinin titremesi.',
+    ],
+  },
 ];
