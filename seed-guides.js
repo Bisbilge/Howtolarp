@@ -1310,4 +1310,36 @@ module.exports = [
       'Aylık ücreti soran birine fiyatı söylerken sesinin titremesi.',
     ],
   },
+  {
+    title: 'Hava Durumu Uzmanı Nasıl Larplanır?',
+    category: 'Diğer',
+    difficulty: 2,
+    summary: 'Ekranda mor bir harita, ağızda "Modeller kar gösteriyor". Hava durumu uzmanı larpında tahminin tutması gerekmez; tuttuğunda hatırlatman yeter.',
+    kit: [
+      'Telefonunda birbirini hiç tutmayan üç hava durumu uygulaması',
+      'Ne gösterdiği belli olmayan, mor ve mavi renkli bir harita ekran görüntüsü',
+      'Ezberlenmiş üç kelime: model, soğuk hava dalgası, polar vorteks',
+      'Her tahminin sonuna eklenecek bir "şimdilik"',
+    ],
+    steps: [
+      'Aralık başında aile grubuna renkli bir harita at ve altına sadece "Geliyor" yaz.',
+      'Kar yağacak mı diye soranlara "Modeller ikiye bölünmüş durumda" de. Hangi modeller olduğunu kimse sormaz.',
+      'Üç uygulamadan hangisi kar gösteriyorsa ona güven. Hiçbiri göstermiyorsa "Uygulamalar yerel etkiyi yakalayamıyor" de.',
+      'Kar yağmazsa "Sistem kuzeye kaydı" de. Yağarsa eski mesajını bul ve tarihini göster.',
+      'Dışarı çıkan herkesi pencereye çağır ve "Bulutun rengine bak" de.',
+      'İlk kar tanesi düştüğü an "Ben demiştim" mesajını gönder. Okullar tatil olursa bir kez daha gönder.',
+    ],
+    phrases: [
+      'Bunlar kar bulutu, bak görürsün.',
+      'Modeller şu an kararsız.',
+      'Asıl soğuk gelecek hafta geliyor.',
+      'Uygulamaya değil, gökyüzüne bakacaksın.',
+    ],
+    risks: [
+      'Kar yağacak dediğin günün güneşli ve ılık geçmesi.',
+      'Aile grubunda geçen yılki "Geliyor" mesajının bulunması.',
+      'Birinin "Polar vorteks tam olarak ne?" diye sorması.',
+      'Senin yüzünden planını iptal eden arkadaşların, o gün güneşte çektikleri fotoğraf.',
+    ],
+  },
 ];
