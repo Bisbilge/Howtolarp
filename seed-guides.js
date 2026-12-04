@@ -1342,4 +1342,36 @@ module.exports = [
       'Senin yüzünden planını iptal eden arkadaşların, o gün güneşte çektikleri fotoğraf.',
     ],
   },
+  {
+    title: 'Mikro Influencer Nasıl Larplanır?',
+    category: 'İnternet Kültürü',
+    difficulty: 2,
+    summary: '812 takipçi ve profilde "İşbirlikleri için DM" yazısı. Mikro influencer larpında takipçi sayısı önemli değil; her kahveyi bir işbirliği gibi paylaşmak önemli.',
+    kit: [
+      'Profil açıklamasında "İşbirlikleri için DM" yazısı',
+      'Odanın köşesinde duran bir halka ışık',
+      'Kendi parasıyla alınıp "PR paketi" diye açılan bir kutu',
+      'Her paylaşımda kullanılan aynı filtre',
+    ],
+    steps: [
+      'Kafede önce masanın fotoğrafını çek, sonra sipariş ver. Kahve soğuyabilir, içerik soğumamalı.',
+      'Kendi aldığın ürünü kutusundan yavaşça çıkar ve "Sevgili markaya teşekkürler" yaz. Hangi marka olduğunu etiketleme.',
+      'Arkadaş buluşmalarında "Bunu story\'ye atmam lazım, bir daha yapar mısın?" de.',
+      'Yılbaşı için bir çekiliş düzenle. Ödül eski kupan, katılım şartı üç arkadaş etiketlemek.',
+      'Takipçi sayını soranlara "Sayı değil, etkileşim önemli" de.',
+      'Restoranda hesap gelince "Normalde bunu konuşuruz ama" de, sonra öde.',
+    ],
+    phrases: [
+      'Bu bir işbirliği değil, gerçekten seviyorum.',
+      'Algoritma bu ay beni hiç sevmiyor.',
+      'Takipçilerim bunu çok soruyor.',
+      'Yakında güzel bir projem var, şimdilik söyleyemem.',
+    ],
+    risks: [
+      'Etiketlediğin markanın seni takip etmemesi.',
+      'Çekilişe katılanların tamamının kuzenlerin olması.',
+      'Garsonun "Fotoğrafı çektiyseniz siparişi alayım mı?" diye sabırla beklemesi.',
+      'Annenin her paylaşımın altına "Çok güzel olmuş yavrum, nerede bu?" yazması.',
+    ],
+  },
 ];
