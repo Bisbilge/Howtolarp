@@ -1374,4 +1374,36 @@ module.exports = [
       'Annenin her paylaşımın altına "Çok güzel olmuş yavrum, nerede bu?" yazması.',
     ],
   },
+  {
+    title: 'Evde Her Şeyi Tamir Eden Biri Nasıl Larplanır?',
+    category: 'Diğer',
+    difficulty: 3,
+    summary: 'Elinde tornavida, ağzında "Ustaya ne gerek var". Tamirci larpında hiçbir şeyi tamir etmen gerekmez; lavabonun altında yeterince uzun süre yatman yeter.',
+    kit: [
+      'Kutusu hiç açılmamış, yetmiş parçalı bir alet çantası',
+      'Kulağın arkasına sıkıştırılmış bir kurşun kalem',
+      'Telefonda kayıtlı, hiçbiri sonuna kadar izlenmemiş üç tamir videosu',
+      'Her arızaya uyan bir "Contası gitmiş" teşhisi',
+    ],
+    steps: [
+      'Kış gelince kombinin önüne çömel, göstergeye uzun uzun bak ve "Basınç düşmüş" de. Ne kadar düştüğünü söyleme.',
+      'Bir şey bozulunca hemen "Ustaya gerek yok" de. Ustanın numarasını yine de telefonda sakla.',
+      'Damlayan musluğun altına bir kova koy ve buna "geçici çözüm" de. Geçici çözüm üç ay sürebilir.',
+      'Sırtüstü yatıp lavabonun altına bak. İçeride ne gördüğünü kimse sormaz.',
+      'Monte ettiğin raftan bir vida artarsa "O yedek" de.',
+      'Usta geldiğinde yanından ayrılma ve her hareketine "Ben de tam onu yapacaktım" de.',
+    ],
+    phrases: [
+      'Contası gitmiş, basit iş.',
+      'Bunun için adam çağrılmaz.',
+      'Önce bir sigortalara bakalım.',
+      'Ustalar her şeyi abartıyor.',
+    ],
+    risks: [
+      'Taktığın rafın misafir geldiği akşam eğilmesi.',
+      'Söktüğün parçanın nereden çıktığını hatırlamamak.',
+      'Ustanın faturasına "önceki müdahaleden kaynaklı ek işçilik" yazması.',
+      'Komşunun matkap istemesi ve matkabın hâlâ faturasıyla kutusunda durması.',
+    ],
+  },
 ];
