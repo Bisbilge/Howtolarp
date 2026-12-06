@@ -1406,4 +1406,36 @@ module.exports = [
       'Komşunun matkap istemesi ve matkabın hâlâ faturasıyla kutusunda durması.',
     ],
   },
+  {
+    title: 'Dekorasyon Uzmanı Nasıl Larplanır?',
+    category: 'Sanat & Estetik',
+    difficulty: 3,
+    summary: 'Koltuğu on santim kaydır ve "Şimdi nefes aldı" de. Dekorasyon larpında para harcaman gerekmez; ışığın nereden geldiğini sık sık sorman yeter.',
+    kit: [
+      'Sehpada üst üste duran, hiç açılmamış iki kalın kitap',
+      'Sarı ışıklı bir lambader (beyaz ışık yasak)',
+      'Bit pazarından alınıp "vintage" diye anlatılan tek bir sandalye',
+      'Ezberlenmiş üç kelime: doku, katman, japandi',
+    ],
+    steps: [
+      'Bir eve girince önce tavana, sonra pencereye bak. "Işık çok güzel giriyor" de; girmiyorsa "Işıkla oynamak lazım" de.',
+      'Arkadaşının koltuğundaki yastıklardan birini çapraz koy ve hiçbir şey söylemeden otur.',
+      'Beyaz tavan lambası gördüğün her evde nazikçe "Bunu sarıya çevirsen her şey değişir" de.',
+      'Yılbaşı süslerine renk sınırı koy: "Bu sene sadece altın ve yeşil." Kırmızı isteyenle tartışma, sadece bak.',
+      'Her mobilya için "Bu parça odaya karakter katmış" de. Hangi parça olduğu önemli değil.',
+      'Kendi evinin fotoğrafını tek bir köşeden çek. Diğer köşeler "proje aşamasında".',
+    ],
+    phrases: [
+      'Burada biraz doku eksik.',
+      'Az ama doğru parça.',
+      'Bu duvar bir şey istiyor ama ne istediğini henüz bilmiyorum.',
+      'Ben eşyayı değil, hissi tasarlıyorum.',
+    ],
+    risks: [
+      'Birinin evinin geri kalanını görmek istemesi.',
+      'Senin tavsiyenle boyanan duvarın akşam ışığında mor görünmesi.',
+      'Halının altına sakladığın uzatma kablosuna misafirlerin önünde takılmak.',
+      'Taşındığından beri kolilerin iki yıldır "proje aşamasında" durduğunun anlaşılması.',
+    ],
+  },
 ];
