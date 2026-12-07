@@ -1438,4 +1438,36 @@ module.exports = [
       'Taşındığından beri kolilerin iki yıldır "proje aşamasında" durduğunun anlaşılması.',
     ],
   },
+  {
+    title: 'Emlak Uzmanı Nasıl Larplanır?',
+    category: 'Diğer',
+    difficulty: 3,
+    summary: 'Her semtin metrekare fiyatını bil, hiçbir yerden ev alma. Emlak uzmanı larpında tapu gerekmez; "Orası beş sene sonra uçacak" demen yeter.',
+    kit: [
+      'Telefonda kayıtlı kırk ilan (hiçbiri aranmamış)',
+      'Her semt için ezberlenmiş bir metrekare fiyatı (doğru olması şart değil)',
+      'Ezberlenmiş üç kelime: amortisman, imar, kat karşılığı',
+      'Haritada daire içine alınmış, kimsenin bilmediği bir bölge',
+    ],
+    steps: [
+      'Biri taşınacağını söyleyince ilk soruları sen sor: "Kaç metrekare, kaçıncı kat, cephe ne tarafa?"',
+      'Her semt için "Orası beş sene sonra uçacak" de. Beş sene sonra kimse hatırlamaz.',
+      'Arkadaşın kirasını söyleyince başını salla ve "Piyasanın biraz altında, şanslısın" de. Kira ne olursa olsun.',
+      'Arabayla geçerken boş bir arsayı göster ve "Zamanında oradan alacaktık" de.',
+      'İlanlara bakarken fotoğraflara değil, kat planına yorum yap: "Salon çok verimsiz kullanılmış."',
+      'Kendi evin sorulursa "Şimdilik kiradayım, doğru fırsatı bekliyorum" de.',
+    ],
+    phrases: [
+      'Toprak asla kaybettirmez.',
+      'Metro gelince orası bambaşka olur.',
+      'Önce amortisman süresine bakmak lazım.',
+      'Ben olsam şimdi değil, baharda bakardım.',
+    ],
+    risks: [
+      'Birinin "Madem bu kadar biliyorsun, sen neden almadın?" diye sorması.',
+      'Yıllar önce "Orası olmaz" dediğin semtten ev alan kuzeninin bayramda evin bugünkü değerini söylemesi.',
+      'Gezdiğiniz evde emlakçının dönüp sana "Siz bu işi biliyorsunuz, ne dersiniz?" diye sorması.',
+      '"Kat karşılığı tam olarak nasıl işliyor?" sorusu.',
+    ],
+  },
 ];
