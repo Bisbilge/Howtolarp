@@ -1470,4 +1470,36 @@ module.exports = [
       '"Kat karşılığı tam olarak nasıl işliyor?" sorusu.',
     ],
   },
+  {
+    title: 'Plaza Çalışanı Nasıl Larplanır?',
+    category: 'Kariyer & İş',
+    difficulty: 2,
+    summary: 'Türkçe cümlenin içine üç İngilizce kelime koy, sonuna da Türkçe ek tak. Plaza larpı yeni bir dil öğrenmek değil, iki dili aynı anda yarım konuşmaktır.',
+    kit: [
+      'Öğle arasında da çıkarılmayan bir yaka kartı',
+      'İçinde çay olsa bile "kahve" denen bir termos bardak',
+      'Ezberlenmiş beş kelime: deadline, brief, check, update, align',
+      'Takvimde içeriği belirsiz, adı "Sync" olan bir toplantı',
+    ],
+    steps: [
+      'Her cümleye bir İngilizce fiil koy ve Türkçe çek: "Bunu bir check\'leyip sana dönerim."',
+      'Yıl sonu yaklaşınca her konuyu Q4 hedeflerine bağla. Q4\'ün ne olduğunu soran olursa sabırla gülümse.',
+      'Öğle yemeğinde iş açılınca "Bunu ayrıca konuşalım" de. Ayrıca hiç konuşulmaz.',
+      'Bir e-postaya cevap vermek yerine "Konuyu bir align edelim" diye toplantı daveti gönder.',
+      'Asansörde karşılaştığın herkese "Yoğun mu?" diye sor. Cevap ne olursa olsun "Bizde de öyle" de.',
+      'Akşam arkadaşlarınla buluşunca farkında olmadan "Bu akşamın brief\'i ne?" diye sor.',
+    ],
+    phrases: [
+      'Bunu offline konuşalım.',
+      'Deadline cuma ama biraz esnetebiliriz.',
+      'Bir update geçebilir misin?',
+      'Konu açıkçası benim scope\'umda değil.',
+    ],
+    risks: [
+      'Annenin "Bu brief ne demek yavrum?" diye sorması.',
+      'Bayramda ne iş yaptığını soran akrabalara verdiğin cevabın üç İngilizce kelimeden oluşması.',
+      'Toplantıda gerçekten bir şey sunmanın istenmesi.',
+      'Yaka kartını takılı unutup hafta sonu pazara gitmek.',
+    ],
+  },
 ];
