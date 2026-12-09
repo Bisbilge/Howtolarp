@@ -1502,4 +1502,36 @@ module.exports = [
       'Yaka kartını takılı unutup hafta sonu pazara gitmek.',
     ],
   },
+  {
+    title: 'Padel Oyuncusu Nasıl Larplanır?',
+    category: 'Spor & Sağlık',
+    difficulty: 2,
+    summary: 'Tenisi bırakmadın, "padele geçtin". Padel larpında topa vurman şart değil; kortu kaç gün önceden kapattığını anlatman yeter.',
+    kit: [
+      'Çantadan sapı görünen, karbon olduğu söylenen bir raket',
+      'Kort ayarlamak için kurulmuş, hiç susmayan dört kişilik bir mesaj grubu',
+      'Kış ortasında da bilekte duran bir ter bandı',
+      'Ezberlenmiş üç kelime: duvar, file önü, bandeja',
+    ],
+    steps: [
+      'Tenis konuşulurken gülümse ve "Ben padele geçtim, daha sosyal" de.',
+      'Haftanı kort saatine göre anlat: "Çarşamba olmaz, akşam kortum var."',
+      'Kuralları soranlara "Tenis gibi ama duvar var" de ve konuyu kapat. Gerisini sen de bilmiyorsun.',
+      'Her maçtan sonra gruba skor yerine fotoğraf at. Skoru soran olursa "Çok çekişmeliydi" de.',
+      'Kaçırdığın her topu "Duvarı okumak zaman alıyor" diye açıkla.',
+      'Kış gelince kapalı korta geç ve fiyatından hiç bahsetmeden "Kapalıda oyun bambaşka" de.',
+    ],
+    phrases: [
+      'Padel bağımlılık yapıyor, dikkatli ol.',
+      'Asıl oyun file önünde dönüyor.',
+      'Dördüncü kişi lazım, gelir misin?',
+      'Tenis bana artık biraz yalnız geliyor.',
+    ],
+    risks: [
+      'Gerçekten dördüncü kişi olarak çağrılmak ve karşı takımın iyi oynaması.',
+      'Duvardan dönmesini beklediğin topun hiç dönmemesi.',
+      'Grupta "Bu hafta kortu kim ödüyor?" mesajı.',
+      'Raketin kılıfından hâlâ fiyat etiketinin sarkması.',
+    ],
+  },
 ];
