@@ -1534,4 +1534,36 @@ module.exports = [
       'Raketin kılıfından hâlâ fiyat etiketinin sarkması.',
     ],
   },
+  {
+    title: 'Her Yolu Bilen Biri Nasıl Larplanır?',
+    category: 'Diğer',
+    difficulty: 3,
+    summary: 'Navigasyonu kapat, "Ben buraları bilirim" de. Yol bilen larpında doğru yoldan gitmen gerekmez; kaybolunca "Kestirmeden gidiyoruz" demen yeter.',
+    kit: [
+      'Sesi kapalı ama gizlice açık duran bir navigasyon uygulaması',
+      'Her semt için ezberlenmiş bir "ara sokak"',
+      'Trafik sıkışınca söylenecek bir "Saatini bilmek lazım"',
+      'Torpidoda katlanmış, hiç açılmamış bir şehir haritası',
+    ],
+    steps: [
+      'Arabaya biner binmez navigasyonu kapat ve "Buna gerek yok" de. Telefonu ekranı aşağı bakacak şekilde dizinde tut.',
+      'Ana yolda trafik varsa hemen bir ara sokağa sap. Ara sokak da tıkalıysa "Ana yol şimdi daha kötüdür" de.',
+      'Her yolculukta en az bir kez "Burası eskiden tek yöndü" de.',
+      'Taksiye binince şoföre güzergâh tarif et. Başka yoldan giderse sessizce iç çek.',
+      'Kaybolduğunu fark ettiğin an hızlan ve "Şuradan dolaşıp çıkacağız" de.',
+      'Varınca saate bak ve "Navigasyon 25 dakika diyordu, 23\'te geldik" de. Kimse kontrol etmez.',
+    ],
+    phrases: [
+      'Ben buraları avucumun içi gibi bilirim.',
+      'Bu saatte o yola girilmez.',
+      'Navigasyon seni ana yola sokar, ben sokmam.',
+      'Bir sağ, bir sol, sonra kendiliğinden çıkıyor.',
+    ],
+    risks: [
+      'Ara sokağın çıkmaz olduğunu geri geri çıkarken anlamak.',
+      'Arka koltuktaki telefonun yüksek sesle "Rota yeniden hesaplanıyor" demesi.',
+      'Aynı fırının önünden üçüncü kez geçmek.',
+      'Tarif ettiğin yolun iki yıl önce yayalaştırılmış olması.',
+    ],
+  },
 ];
