@@ -1566,4 +1566,36 @@ module.exports = [
       'Tarif ettiğin yolun iki yıl önce yayalaştırılmış olması.',
     ],
   },
+  {
+    title: 'Her Duruma Caps Bulan Biri Nasıl Larplanır?',
+    category: 'İnternet Kültürü',
+    difficulty: 2,
+    summary: 'Her mesaja yazıyla değil, caps\'le cevap ver. Caps larpında komik olman gerekmez; doğru görseli doğru saniyede atman yeter.',
+    kit: [
+      'Galeride "caps" adlı, üç bin fotoğraflık bir albüm',
+      'Hiçbirini kendin yapmadığın ama "benim arşiv" dediğin bir sticker paketi',
+      'Aramadan bulabildiğin beş klasik gif',
+      'Hızlı kaydıran bir başparmak',
+    ],
+    steps: [
+      'Grupta biri ciddi bir şey sorunca önce caps at, sonra cevap ver. Cevabı unutsan da olur.',
+      'Doğru görseli bulman üç dakika sürse bile bulunca "Anında aklıma geldi" de.',
+      'Yeni çıkan her caps için "Bunu ben iki gün önce bulmuştum" de.',
+      'Bir caps\'i açıklaman istenirse açıklama; "Anlayan anlar" de.',
+      'Kimse bir şey yazmazsa grubu canlandırmak için sebepsiz bir görsel at ve tepkileri bekle.',
+      'Yıl sonunda en çok kullandığın beş görseli "Yılın özeti" diye paylaş.',
+    ],
+    phrases: [
+      'Dur, bunun caps\'i var bende.',
+      'Bu görsel tam şu an için yapılmış.',
+      'Eski internetin tadı başkaydı.',
+      'Bunu ben bulmadım ama ben yaydım.',
+    ],
+    risks: [
+      'Arkadaş grubuna atacağın görseli iş grubuna atmak.',
+      'Galeri açıkken telefonunu birine fotoğraf göstermek için uzatmak.',
+      'Attığın görselin kaynağını soran biri.',
+      'Gruptaki herkesin aynı görseli senden önce atmış olması.',
+    ],
+  },
 ];

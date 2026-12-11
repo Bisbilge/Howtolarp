@@ -36,6 +36,7 @@ sillage designer twitter family wishlist friday
 carving off-piste après-ski skipass
 japandi
 deadline brief align offline
+sticker gif
 `.trim().split(/\s+/));
 
 const TR_ONLY = /[çğıöşüÇĞİÖŞÜ]/;
