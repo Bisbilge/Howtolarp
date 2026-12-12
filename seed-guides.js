@@ -1598,4 +1598,36 @@ module.exports = [
       'Gruptaki herkesin aynı görseli senden önce atmış olması.',
     ],
   },
+  {
+    title: 'Her Yerde Tanıdığı Olan Biri Nasıl Larplanır?',
+    category: 'Diğer',
+    difficulty: 2,
+    summary: '"Dur, orada benim bir tanıdık var" de ve telefonu çıkar. Tanıdık larpında kimseyi tanıman gerekmez; rehberde soyadı yazılmamış birkaç isim yeter.',
+    kit: [
+      'Rehberde "Usta", "Kasap Abi" ve "Kuzenin Arkadaşı" diye kayıtlı numaralar',
+      'Kimin olduğunu hatırlamadığın bir "Kemal Bey (Oto)"',
+      'Her esnafa söylenecek bir "Nasılsın usta, işler iyi mi?"',
+      'Hiçbir zaman sonuçlanmayan bir "Ben bir sorayım"',
+    ],
+    steps: [
+      'Biri bir sorunu anlatırken cümlesini bitirmesini bekleme: "Dur, benim orada bir tanıdık var."',
+      'Restoranda garsona adıyla seslen. Adını yaka kartından okuduğunu kimse fark etmez.',
+      'Telefonu çıkar, rehberde aşağı kaydır, bir süre bak ve "Şimdi meşguldür, akşam ararım" de.',
+      'Pazarda her tezgâhta "Bizim fiyatımızdan ver" de. Ne demek olduğunu ikiniz de bilmiyorsunuz.',
+      'İş hallolursa "Benim adam halletti" de; hallolmazsa "Adam yıllık izinde" de.',
+      'Yılbaşında rehberindeki herkese toplu "İyi seneler" mesajı at. Cevap verenler tanıdık sayılır.',
+    ],
+    phrases: [
+      'Sen benim adımı ver, yeter.',
+      'Orada bizim bir çocuk var.',
+      'Ben bir sorayım, sana dönerim.',
+      'Bu işler tanıdıksız olmaz.',
+    ],
+    risks: [
+      'Adını verdiğin yerde kimsenin seni tanımaması.',
+      'Tanıdık dediğin ustanın sana herkesten pahalı fiyat söylemesi.',
+      'Arkadaşının "Hadi şimdi ara, yanında olayım" demesi.',
+      'Rehberdeki "Usta"nın aslında üç farklı usta olduğunun ortaya çıkması.',
+    ],
+  },
 ];
