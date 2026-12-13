@@ -1630,4 +1630,36 @@ module.exports = [
       'Rehberdeki "Usta"nın aslında üç farklı usta olduğunun ortaya çıkması.',
     ],
   },
+  {
+    title: 'Kitap Kurdu Nasıl Larplanır?',
+    category: 'Zeka & Kültür',
+    difficulty: 3,
+    summary: 'Yılbaşına üç hafta kala okuma hedefinin yarısındasın. Kitap kurdu larpında kitabı bitirmen gerekmez; ince kitapları seçmeyi bilmen yeter.',
+    kit: [
+      'Okuma uygulamasında iddialı bir yıllık hedef (52 kitap)',
+      'Çantada hep taşınan, ayracı hep aynı sayfada duran bir roman',
+      'Rafın ön sırasında klasikler, arka sırasında her şey',
+      'Kahve ve kitabın birlikte göründüğü tek bir fotoğraf',
+    ],
+    steps: [
+      'Aralık ortasında hedefin gerisinde kaldığını fark et ve yüz sayfanın altındaki kitapları ara. Novella da kitaptır.',
+      'Biri bir kitaptan bahsedince "Çevirisinden mi okudun?" diye sor. Cevap ne olursa olsun "Çeviride biraz kayboluyor" de.',
+      'Bir uyarlama film konuşulurken "Kitabı çok daha iyiydi" de. Kitabı olup olmadığını önceden kontrol et.',
+      'Kitapçıda bir kitabı aç, ilk cümleyi oku, gözlerini kapat ve yerine koy.',
+      'Yarım bıraktığın kitaplar için "Ona henüz hazır değildim" de.',
+      'Yıl sonunda okuduğun kitapların kapaklarını yan yana dizip paylaş. Yarım kalanları da koy; kapak kapaktır.',
+    ],
+    phrases: [
+      'Ben genelde aynı anda üç kitap okurum.',
+      'Yazarın asıl iyi kitabı az bilinen ilk kitabıdır.',
+      'Aslında ben o kitabı değil, o kitap beni okudu.',
+      'Sesli kitap da sayılır, değil mi?',
+    ],
+    risks: [
+      'Birinin "Sonunu nasıl buldun?" diye sorması.',
+      'Ayracın aylardır 47. sayfada durduğunun görülmesi.',
+      'Bir arkadaşının okuma uygulamasında senin listeni açması.',
+      'Kitap kulübüne davet edilmek ve ayın kitabının 800 sayfa olması.',
+    ],
+  },
 ];
