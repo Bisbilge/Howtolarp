@@ -1662,4 +1662,36 @@ module.exports = [
       'Kitap kulübüne davet edilmek ve ayın kitabının 800 sayfa olması.',
     ],
   },
+  {
+    title: 'Klasik Müzik Dinleyicisi Nasıl Larplanır?',
+    category: 'Sanat & Estetik',
+    difficulty: 4,
+    summary: 'Bölümler arasında alkışlama, alkışlayana da hafifçe bak. Klasik müzik larpında nota bilmen gerekmez; ne zaman alkışlanmayacağını bilmen yeter.',
+    kit: [
+      'Siyah bir kazak ve sadece konser için giyilen bir palto',
+      'Adını doğru telaffuz edebildiğin üç besteci',
+      'Telefonda "Odaklanmak için klasik" adlı bir çalma listesi',
+      'Ezberlenmiş üç kelime: adagio, yorum, akustik',
+    ],
+    steps: [
+      'Konserde bölümler arasında kimse alkışlamıyorsa sen de alkışlama. Biri alkışlarsa ona hafifçe bak.',
+      'Programı aç ve parmağınla takip ediyormuş gibi yap. Hangi bölümde olduğunuzu yan koltuktakinden öğren.',
+      'Bir eser hakkında fikrin sorulursa "Bu yorumu biraz hızlı buldum" de. Her yorum birine hızlı gelmiştir.',
+      'Yılbaşı konserine bilet almayı aralık başında konuş, ocakta "Bu sene kaçırdım" de.',
+      'Arabada klasik müzik aç; biri konuşmaya başlayınca sesi kıs ve "Şu kısmı dinle" de.',
+      'Konser bitince salonun akustiğini öv. Müzikten bahsetmene gerek yok.',
+    ],
+    phrases: [
+      'Kayıttan dinlemek başka, salonda dinlemek başka.',
+      'Bu eseri ilk kez bir kış akşamı dinlemiştim.',
+      'Orkestra bugün biraz temkinliydi.',
+      'Ben aslında oda müziğini daha çok severim.',
+    ],
+    risks: [
+      'Bölümler arasında alkışlayan ilk ve tek kişi olmak.',
+      'Birinin "En sevdiğin senfoni hangisi, neden?" diye sorması.',
+      'Konserin en sessiz anında telefonunun çalması.',
+      'Arkadaşının, açtığın eseri bir müşteri hizmetleri bekleme müziğinden tanıması.',
+    ],
+  },
 ];

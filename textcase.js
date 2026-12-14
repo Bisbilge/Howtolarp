@@ -37,6 +37,7 @@ carving off-piste après-ski skipass
 japandi
 deadline brief align offline
 sticker gif
+adagio
 `.trim().split(/\s+/));
 
 const TR_ONLY = /[çğıöşüÇĞİÖŞÜ]/;
