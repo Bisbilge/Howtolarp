@@ -1694,4 +1694,36 @@ module.exports = [
       'Arkadaşının, açtığın eseri bir müşteri hizmetleri bekleme müziğinden tanıması.',
     ],
   },
+  {
+    title: 'Sunum Ustası Nasıl Larplanır?',
+    category: 'Kariyer & İş',
+    difficulty: 3,
+    summary: 'Slayta az yazı koy, salona uzun uzun bak. Sunum ustası larpında ne anlattığın değil, ne kadar uzun durakladığın önemlidir.',
+    kit: [
+      'Her slaytta tek bir kelime ve kocaman bir fotoğraf',
+      'Hiçbir şeyi göstermese de elden bırakılmayan bir lazer işaretçi',
+      'Zor sorular için hazır bir "Bu çok iyi bir soru"',
+      'Hiç açılmayan bir "Ek slaytlar" bölümü',
+    ],
+    steps: [
+      'Sunuma bir soruyla başla: "Hiç düşündünüz mü...?" Cevap beklemeden devam et.',
+      'Yıl sonu sunumunda her rakamı "geçen yıla göre" diye anlat. Geçen yılın rakamını hiç gösterme.',
+      'Zor bir soru gelince "Bunu sona saklayalım" de. Sonda zaman kalmamasını sağla.',
+      'Yeni slayta geçmeden önce sus ve salona bak. Ne kadar uzun bakarsan o kadar önemli görünür.',
+      'Grafiklerin yükselen kısmını lazerle daire içine al, düşen kısmından hızla geç.',
+      'Bitirirken "Sorusu olan?" de ve kimse el kaldırmadan "Yoksa teşekkürler" diye ekle.',
+    ],
+    phrases: [
+      'Burada asıl hikaye şu.',
+      'Rakamlara takılmayalım, eğilime bakalım.',
+      'Bunu birazdan açacağım.',
+      'Detaylar ekte var.',
+    ],
+    risks: [
+      'Projeksiyonun bağlanmaması ve sunumu dizüstünün ekranından anlatmak zorunda kalmak.',
+      'Birinin "Bir önceki slayta dönebilir miyiz?" demesi.',
+      'Ek slaytların açılmasının istenmesi ve ek slaytların boş çıkması.',
+      'Ekranda beliren bir bildirimin bütün salona görünmesi.',
+    ],
+  },
 ];
