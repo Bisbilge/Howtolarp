@@ -1726,4 +1726,36 @@ module.exports = [
       'Ekranda beliren bir bildirimin bütün salona görünmesi.',
     ],
   },
+  {
+    title: 'Bisikletçi Nasıl Larplanır?',
+    category: 'Spor & Sağlık',
+    difficulty: 3,
+    summary: 'Bisiklete binmekten çok bisikletin ağırlığından bahset. Bisikletçi larpında asıl varış noktası, kahve molası verilen kafedir.',
+    kit: [
+      'Takım halinde, biraz fazla dar bir bisiklet forması',
+      'Pedala kilitlenen ama yürürken tıkırdayan bir çift ayakkabı',
+      'Gramına kadar bilinen bir bisiklet ağırlığı',
+      'Ezberlenmiş üç kelime: kadans, irtifa, watt',
+    ],
+    steps: [
+      'Bisikletinden bahsederken fiyatını değil ağırlığını söyle: "Sekiz kilonun altında."',
+      'Her sürüşün ortasında bir kafede dur ve bisikleti camdan görünecek yere yasla. Molanın sürüşten uzun sürmesi normaldir.',
+      'Kış gelince "Sezonu kapattım, artık evde çalışıyorum" de. Evdeki bisiklet bu arada askılık olarak da işe yarar.',
+      'Arabayla giderken her yokuşta "Burası güzel bir tırmanış" de.',
+      'Paylaştığın her sürüşün altına kaç metre tırmandığını yaz. Kaç kilometre gittiğini yazma.',
+      'Kafede tıkırdayan ayakkabılarla yürürken dönüp bakanları hayranlık olarak kabul et.',
+    ],
+    phrases: [
+      'Ben artık sadece kilitli pedal kullanıyorum.',
+      'Bugün rüzgâr tam karşıdan vardı.',
+      'Önemli olan mesafe değil, irtifa.',
+      'Bu sezon biraz dinlendim.',
+    ],
+    risks: [
+      'Bir grubun seni gerçek bir sürüşe davet etmesi ve ilk yokuşta geride kalmak.',
+      'Kırmızı ışıkta ayağını pedaldan çıkaramayıp yavaşça yana devrilmek.',
+      'Uygulamadaki son sürüşünün eylül ayında olması.',
+      'Lastiğin patlaması ve nasıl değiştirileceğini bilmemek.',
+    ],
+  },
 ];
