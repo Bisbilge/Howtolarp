@@ -1758,4 +1758,36 @@ module.exports = [
       'Lastiğin patlaması ve nasıl değiştirileceğini bilmemek.',
     ],
   },
+  {
+    title: 'Apartman Grubu Yöneticisi Nasıl Larplanır?',
+    category: 'İnternet Kültürü',
+    difficulty: 2,
+    summary: 'Gruba her sabah bir duyuru at, kimse okumasa da. Apartman grubu yöneticisi larpında seçilmiş olman gerekmez; "Sayın komşularımız" diye başlaman yeter.',
+    kit: [
+      'Her mesajın başında duran bir "Sayın komşularımız,"',
+      'Asansöre bantla yapıştırılmış, şeffaf dosyaya konmuş bir duyuru',
+      'Kimseye gönderilmemiş ama her an gönderilebilecek bir aidat tablosu fotoğrafı',
+      'Her mesajın sonuna eklenen bir "Bilgilerinize sunarım"',
+    ],
+    steps: [
+      'Her mesaja "Sayın komşularımız" diye başla, "Bilgilerinize sunarım" diye bitir. Arada ne yazdığın önemli değil.',
+      'Kar haberi gelince grupta tuz ve kürek konusunu aç. Kimin küreyeceğini asla belirleme.',
+      'Biri kombi sorunundan bahsedince "Yönetim olarak ilgileniyoruz" de. Yönetim sensin ve ilgilenmiyorsun.',
+      'Yılbaşı yaklaşırken girişe süs asmak için oylama başlat. Oy veren tek kişi sen ol.',
+      'Gece 23.00\'ten sonra mesaj atanlara nazikçe "Saygı çerçevesinde lütfen" yaz. Saat 23.40\'ta.',
+      'Tartışma çıkınca grup ayarlarını "Sadece yöneticiler yazabilir" yap ve son sözü söyle.',
+    ],
+    phrases: [
+      'Konu yönetim tarafından not edilmiştir.',
+      'Ortak alanlar hepimizin.',
+      'Bunu bir sonraki toplantıda görüşelim.',
+      'Lütfen gruba sadece apartmanla ilgili mesaj atalım.',
+    ],
+    risks: [
+      'Gerçek yöneticinin gruba katılıp "Pardon, siz kimsiniz?" diye sorması.',
+      'Kendi aidatının üç aydır ödenmediğinin ortaya çıkması.',
+      'Toplantı çağrısına sadece senin gelmen.',
+      'Gruba yanlışlıkla kendi alışveriş listeni göndermek.',
+    ],
+  },
 ];
