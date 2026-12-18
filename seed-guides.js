@@ -1790,4 +1790,36 @@ module.exports = [
       'Gruba yanlışlıkla kendi alışveriş listeni göndermek.',
     ],
   },
+  {
+    title: 'Tavla Ustası Nasıl Larplanır?',
+    category: 'Diğer',
+    difficulty: 3,
+    summary: 'Zarı atmadan önce avucunda uzun uzun salla, gelen zara hiç şaşırma. Tavla larpında kazanmak şart değil; pulları hızlı ve gürültülü oynamak yeter.',
+    kit: [
+      'Kapağı açılınca sesi bütün odaya yayılan ahşap bir tavla',
+      'Ezberlenmiş zar adları: dü şeş, şeş beş, hep yek',
+      'Her kötü zarda söylenecek bir "Zar her zaman adama gelmez"',
+      'Rakibe atılacak, kırıcı olmayan üç laf',
+    ],
+    steps: [
+      'Zarı atmadan önce avucunda uzun uzun salla ve üfle. Atarken bileğini hafifçe çevir.',
+      'Gelen zarı yüksek sesle söyle ve pulları hiç düşünmeden hızlıca oyna. Yanlış oynasan da o hızda kimse fark etmez.',
+      'Rakip iyi zar atınca "Zarla oynuyor" de. Sen iyi zar atınca "Hesap bu" de.',
+      'Oyunun başında "Kaç el oynuyoruz?" diye sor. Kaybedersen bir el daha iste.',
+      'Kapı aldığın her seferde masaya hafifçe vurarak ilan et.',
+      'Mars olursan "Isınma turuydu" de.',
+    ],
+    phrases: [
+      'Bu zarla ancak bu oynanır.',
+      'Tavla akıl oyunu, zar sadece bahane.',
+      'Bizim mahallede beni yenen yoktu.',
+      'Bir el daha, rövanş.',
+    ],
+    risks: [
+      'Kahvehanede yaşlı bir amcanın gülümseyerek "Gel bir el atalım" demesi.',
+      'Pulları ters yöne oynamak.',
+      'Kırılan pulunu nereden sokacağını bilmemek.',
+      'Rakibinin "Pullarını bir say bakalım" demesi.',
+    ],
+  },
 ];
