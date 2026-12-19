@@ -1822,4 +1822,36 @@ module.exports = [
       'Rakibinin "Pullarını bir say bakalım" demesi.',
     ],
   },
+  {
+    title: 'Evden Çok Çalışan Biri Nasıl Larplanır?',
+    category: 'Kariyer & İş',
+    difficulty: 2,
+    summary: 'Üstte gömlek, altta pijama, ekranda yeşil nokta. Evden çok çalışan larpında çalışman gerekmez; durumunun hep "çevrimiçi" görünmesi yeter.',
+    kit: [
+      'Kamera kadrajına girecek kadar ütülü bir gömlek',
+      'Arkada duran, hiç okunmamış kitaplarla dolu bir raf',
+      'Arada bir fareyi oynatan bir dirsek',
+      'Her toplantı için hazır bir "Sesim geliyor mu?"',
+    ],
+    steps: [
+      'Mesai başında herkesten önce "Günaydın, başladım" yaz. Sonra kahvaltı hazırla.',
+      'Kameran kapalıyken bile arada "Evet, katılıyorum" de. Neye katıldığını sonradan öğrenirsin.',
+      'Zor bir soru gelince mikrofonun kapalıymış gibi dudaklarını oynat, sonra "Pardon, sessizdeymişim" de.',
+      'Akşam 21.00\'de iş grubuna kısa bir mesaj at. Herkes hâlâ çalıştığını düşünsün.',
+      'Yılbaşı haftası "Ben zaten evdeyim, açık kalırım" de ve durumunu yeşil bırak.',
+      'Her toplantının sonunda "Bunu yazılı olarak geçerim" de. Yazılı olarak hiçbir şey geçme.',
+    ],
+    phrases: [
+      'Sesim geliyor mu?',
+      'Bağlantım biraz kesik kesik.',
+      'Toplantıdan sonra özetleyip atarım.',
+      'Evden aslında daha çok çalışıyorum.',
+    ],
+    risks: [
+      'Kameranın açık kaldığını fark etmeden ayağa kalkmak.',
+      'Ekran paylaşırken arka sekmede açık kalan dizi.',
+      'Fareye dokunmayınca durumunun sarıya dönmesi.',
+      'Mikrofon açıkken kapıdaki kuryeye "Kapının önüne bırakın!" diye seslenmek.',
+    ],
+  },
 ];
