@@ -1854,4 +1854,36 @@ module.exports = [
       'Mikrofon açıkken kapıdaki kuryeye "Kapının önüne bırakın!" diye seslenmek.',
     ],
   },
+  {
+    title: 'Gökyüzü Meraklısı Nasıl Larplanır?',
+    category: 'Zeka & Kültür',
+    difficulty: 3,
+    summary: 'Yılın en uzun gecesinde balkona çık ve parlak bir noktayı göster. Gökyüzü larpında yıldızları tanıman gerekmez; parmağını güvenle kaldırman yeter.',
+    kit: [
+      'Toz içinde, kapağı hiç açılmamış bir teleskop',
+      'Gökyüzüne tutunca yıldız adlarını gösteren bir telefon uygulaması',
+      'Ezberlenmiş üç ad: Orion, Kutup Yıldızı, Satürn',
+      'Şehir ışıklarından şikâyet etmek için hazır bir iç çekiş',
+    ],
+    steps: [
+      '21 Aralık akşamı herkese "Bu gece yılın en uzun gecesi" diye hatırlat. Devamını bilmene gerek yok.',
+      'Balkonda parlak bir noktayı göster ve "Şu Venüs" de. Hareket etmeye başlarsa "Uydu" de.',
+      'Her bulutlu gecede "Bu şehirde ışık kirliliği çok" de.',
+      'Uygulamayı açarken ekranı kimseye gösterme. Adları ezbere biliyormuş gibi oku.',
+      'Bir meteor yağmuru haberi görünce "Saat üçte, şehir dışında, tam kuzeye bakmak lazım" de ve evde uyu.',
+      'Konu ne olursa olsun bir noktada "Gördüğümüz ışık aslında binlerce yıl önce yola çıktı" de.',
+    ],
+    phrases: [
+      'Burada hiçbir şey görünmüyor, köye gitmek lazım.',
+      'Gördüğümüz yıldızların bazıları çoktan sönmüş olabilir.',
+      'Bu dolunay değil, bir gün sonrası.',
+      'Satürn\'ün halkalarını bir kez kendi gözümle gördüm.',
+    ],
+    risks: [
+      'Gösterdiğin yıldızın yanıp sönerek uzaklaşması.',
+      'Birinin teleskobu kurmanı istemesi.',
+      'Arkadaşının aynı uygulamayı açıp söylediğin adın yanlış olduğunu göstermesi.',
+      'Gerçekten köye gidip hiçbir yıldızı tanıyamamak.',
+    ],
+  },
 ];
