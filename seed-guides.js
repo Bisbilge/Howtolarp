@@ -1886,4 +1886,36 @@ module.exports = [
       'Gerçekten köye gidip hiçbir yıldızı tanıyamamak.',
     ],
   },
+  {
+    title: 'Seramikçi Nasıl Larplanır?',
+    category: 'Sanat & Estetik',
+    difficulty: 3,
+    summary: 'Bir kez atölyeye git, çamurlu ellerinin fotoğrafını çek. Seramik larpında kupa yapman gerekmez; "Fırından çıkmasını bekliyorum" demen yeter.',
+    kit: [
+      'Tırnak altında kalmış, haftalarca çıkmayan bir parça çamur',
+      'Hafif yamuk, kulpu sonradan yapıştırılmış bir kupa',
+      'Ezberlenmiş üç kelime: çark, sır, pişirim',
+      'Atölyede çekilmiş, sadece ellerin göründüğü bir video',
+    ],
+    steps: [
+      'Her sohbette bir noktada "Bu hafta çarka oturamadım" de. Sanki her hafta oturuyormuşsun gibi.',
+      'Arkadaşının evinde bir tabak görünce ters çevir ve altına bak. Ne aradığını kimse sormaz.',
+      'Yaptığın her şeyin yamukluğunu "el yapımının ruhu" diye açıkla.',
+      'Yılbaşında herkese kendi yaptığın kupalardan hediye et. Hepsi aynı yöne yamuk olsun, imza gibi.',
+      'Bir şey sorulduğunda "Fırından çıkmasını bekliyorum" de. Fırın aylarca sürebilir.',
+      'Kafede kahven gelince fincanı eline al, sırını incele ve "Güzel pişirilmiş" de.',
+    ],
+    phrases: [
+      'Çamurla çalışmak terapi gibi.',
+      'Her parça biraz farklı, olay da bu zaten.',
+      'Sır biraz akmış ama hoşuma gitti.',
+      'Seramik sabır işi.',
+    ],
+    risks: [
+      'Hediye ettiğin kupanın ilk çayda sızdırması.',
+      'Birinin "Atölye hangisi, ben de geleyim" deyip ikinci derste senden iyi yapması.',
+      'Çarkta çamuru ortalamayı canlı göstermenin istenmesi.',
+      'Paylaştığın tabağın aslında atölye hocasının tabağı olduğunun anlaşılması.',
+    ],
+  },
 ];
