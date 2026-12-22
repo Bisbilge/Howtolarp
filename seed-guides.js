@@ -1918,4 +1918,36 @@ module.exports = [
       'Paylaştığın tabağın aslında atölye hocasının tabağı olduğunun anlaşılması.',
     ],
   },
+  {
+    title: 'Halı Saha Kaptanı Nasıl Larplanır?',
+    category: 'Spor & Sağlık',
+    difficulty: 2,
+    summary: 'Takımı kur, sahayı ayarla, kendini forvete yaz. Halı saha kaptanı larpında iyi oynaman gerekmez; maç sonunda "Bugün kanatlar çalışmadı" demen yeter.',
+    kit: [
+      'Ayın bütün maç tarihlerinin yazılı olduğu, kimsenin okumadığı bir grup mesajı',
+      'Maç öncesi yapılan, maçın kendisinden uzun süren bir ısınma',
+      'Kale arkasında duran, kimsenin giymek istemediği kaleci eldivenleri',
+      'Her hafta hazır bir "Bir kişi eksik, kim gelir?"',
+    ],
+    steps: [
+      'Takımları sen kur ve en iyi iki oyuncuyu kendi tarafına al. Sonra "Dengeli oldu" de.',
+      'Maçtan bir saat önce gruba "Bir kişi eksik" yaz. Bu mesaj her hafta aynı saatte atılır.',
+      'Isınırken herkesin duyacağı şekilde "Geçen hafta arka adalem çekmişti" de. Bugünkü performansın böylece sigortalanır.',
+      'Top sana gelince pas verme. Kaptırınca "Ben alan açıyordum" de.',
+      'Her golden sonra kaleciye değil savunmaya "Konuşun biraz!" diye seslen.',
+      'Maç sonu saha parasını toplarken kendi payını en son ver.',
+    ],
+    phrases: [
+      'Bugün kanatlar çalışmadı.',
+      'Sahada konuşmak lazım arkadaşlar.',
+      'Bir dahaki maça üçlü savunmayla çıkalım.',
+      'Son gol kazanır.',
+    ],
+    risks: [
+      'Takımlar başkası tarafından kurulunca senin tarafının hep kaybetmesi.',
+      'Kenardan çekilen videoda topa hiç dokunmadığının görülmesi.',
+      'Saha sahibinin "Geçen haftanın parası hâlâ eksik" demesi.',
+      'Soğuk bir aralık akşamı grupta "Geliyorum" yazan tek kişinin sen olması.',
+    ],
+  },
 ];
