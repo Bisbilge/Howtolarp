@@ -1950,4 +1950,36 @@ module.exports = [
       'Soğuk bir aralık akşamı grupta "Geliyorum" yazan tek kişinin sen olması.',
     ],
   },
+  {
+    title: 'Yıl Sonu Özeti Paylaşan Biri Nasıl Larplanır?',
+    category: 'İnternet Kültürü',
+    difficulty: 2,
+    summary: 'On iki ayın en iyi on fotoğrafını seç, altına "Ne yıldı ama" yaz. Yıl sonu özeti larpında dolu bir yıl geçirmen gerekmez; dolu görünen bir galeri yeter.',
+    kit: [
+      'Yıl boyunca çekilmiş üç gün batımı, iki kahve ve bir konser bileti fotoğrafı',
+      'Bir kez gidilen tatilden on beş farklı açı',
+      'Her yıl aynı kalıpla yazılan bir "Bu yıl bana çok şey öğretti"',
+      'Şarkısı önceden seçilmiş bir photo dump',
+    ],
+    steps: [
+      'Aralığın son haftası galerinin en başına in ve ocak ayını ilk kez gör.',
+      'Tek bir tatilin fotoğraflarını üç ayrı ayın anısıymış gibi araya serpiştir.',
+      'Sıradan bir pazar kahvaltısını "küçük mutluluklar" diye seriye ekle.',
+      'Yılı tek kelimeyle özetle: "Dönüşüm." Neyin neye dönüştüğünü açıklama.',
+      'Serinin sonuna bulanık bir gece fotoğrafı koy. Gizem katar.',
+      'Gelen her yoruma "Senin de yılın güzel geçmiştir umarım" diye cevap ver.',
+    ],
+    phrases: [
+      'Ne yıldı ama.',
+      'Bu yıl bana çok şey öğretti.',
+      'Yeni yıl, hazırım.',
+      'Fotoğraflar her şeyi anlatmıyor ama olsun.',
+    ],
+    risks: [
+      'Bir arkadaşının "Bu fotoğraf geçen yıldan değil mi?" diye yorum yazması.',
+      'On fotoğraftan altısının aynı kafede çekildiğinin fark edilmesi.',
+      '"Dönüşüm" kelimesinin ne anlama geldiğini soran bir akraba.',
+      'Galerideki dört bin ekran görüntüsünün arasında kaybolup paylaşımı ocağa bırakmak.',
+    ],
+  },
 ];
