@@ -1982,4 +1982,36 @@ module.exports = [
       'Galerideki dört bin ekran görüntüsünün arasında kaybolup paylaşımı ocağa bırakmak.',
     ],
   },
+  {
+    title: 'Hediye Seçmeyi Bilen Biri Nasıl Larplanır?',
+    category: 'Diğer',
+    difficulty: 2,
+    summary: 'Hediyeyi değil, hediyenin hikayesini ver. Hediye seçmeyi bilen biri larpında doğru şeyi alman gerekmez; verirken "Seni düşünerek aldım" demen yeter.',
+    kit: [
+      'Kasımda toplu alınıp dolabın üst rafında bekleyen beş adet mum',
+      'El yazısıyla yazılmış, hediyeden daha uzun bir kart',
+      'Kraft kâğıt, bir parça ip ve kurutulmuş bir portakal dilimi',
+      'Her hediyenin yanına eklenecek bir "Küçük bir şey ama"',
+    ],
+    steps: [
+      'Yıl boyunca biri bir şeyden bahsedince telefonuna not al. Not al ama o şeyi alma.',
+      'Listedeki herkese aynı mumu al, her birine farklı bir koku adı söyle.',
+      'Paketi o kadar özenli yap ki kimse açmaya kıyamasın. İçindeki böylece ikinci planda kalır.',
+      'Hediyeyi verirken "Gördüm, aklıma sen geldin" de. Gördüğün yer marketin kasası olsa bile.',
+      'Yılbaşı çekilişinde bütçenin hemen altında kal ve fiyat etiketini sabırla sök.',
+      'Sana gelen hediyeyi açınca "Tam aradığım şey" de. Ne aradığını kimse bilmiyor.',
+    ],
+    phrases: [
+      'Küçük bir şey ama seni düşünerek aldım.',
+      'Değeri fiyatında değil.',
+      'Paketi açmaya kıyamayacaksın, biliyorum.',
+      'Fişi kutunun içinde, değiştirmek istersen.',
+    ],
+    risks: [
+      'İki arkadaşının aynı mumu aynı masada açması.',
+      'Fiyat etiketinin yarısının sökülmeden kalması.',
+      'Geçen yıl birinden gelen hediyeyi bu yıl aynı kişiye vermek.',
+      '"Fişi var mı?" sorusu.',
+    ],
+  },
 ];
