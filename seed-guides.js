@@ -2014,4 +2014,36 @@ module.exports = [
       '"Fişi var mı?" sorusu.',
     ],
   },
+  {
+    title: 'İş Görüşmesi Ustası Nasıl Larplanır?',
+    category: 'Kariyer & İş',
+    difficulty: 3,
+    summary: 'En büyük zayıflığın mükemmeliyetçilik, beş yıl sonra kendini bu şirkette görüyorsun. İş görüşmesi larpında işi bilmen gerekmez; soruları önceden bilmen yeter.',
+    kit: [
+      'Üç farklı şirkete göre düzenlenmiş üç farklı CV',
+      'Görüşmeye on dakika erken gidecek kadar zaman',
+      'Ezberlenmiş bir "En büyük zayıflığım..." cevabı',
+      'Görüşmenin sonu için hazır bir "Benim de bir sorum olacak"',
+    ],
+    steps: [
+      'Zayıf yönün sorulunca kısa bir sessizlik bırak, sonra "Bazen fazla mükemmeliyetçi olabiliyorum" de.',
+      '"Beş yıl sonra kendinizi nerede görüyorsunuz?" sorusuna "Burada, daha fazla sorumlulukla" diye cevap ver. Gözünü kırpma.',
+      'Her cevabı bir hikayeyle anlat: durum, görev, eylem, sonuç. Sonuç mutlaka yüzdeli olsun.',
+      'Şirketin sitesinden bir değer cümlesini ezberle ve kendi fikrinmiş gibi söyle.',
+      'Sonunda "Bu pozisyonda başarıyı nasıl ölçüyorsunuz?" diye sor. Cevabı dinlerken not alır gibi yap.',
+      'Maaş beklentisi sorulursa önce onların söylemesini bekle. Kimse söylemezse "Esneğim" de.',
+    ],
+    phrases: [
+      'Bu soruyu sormanıza çok sevindim.',
+      'Takım oyuncusuyum ama tek başıma da çalışabilirim.',
+      'Zorluklar beni motive eder.',
+      'Şirketinizin vizyonu beni çok etkiledi.',
+    ],
+    risks: [
+      'CV\'nde "ileri seviye" yazdığın programı canlı kullanmanın istenmesi.',
+      'Ezberlediğin değer cümlesinin rakip şirkete ait çıkması.',
+      '"Bir başarısızlığınızı anlatır mısınız?" sorusunda yine mükemmeliyetçiliği anlatmak.',
+      'Görüntülü görüşmede arkandaki kitaplığın bir duvar kâğıdı olduğunun fark edilmesi.',
+    ],
+  },
 ];
