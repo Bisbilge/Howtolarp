@@ -2046,4 +2046,36 @@ module.exports = [
       'Görüntülü görüşmede arkandaki kitaplığın bir duvar kâğıdı olduğunun fark edilmesi.',
     ],
   },
+  {
+    title: 'Ege\'ye Yerleşmiş Biri Nasıl Larplanır?',
+    category: 'Yaşam Tarzı',
+    difficulty: 3,
+    summary: 'Kışın bomboş bir sahil kasabasında yaşadığını herkese anlat. Ege larpında taşınmış olman gerekmez; hafta sonu fotoğraflarını "Artık burası evim" diye paylaşman yeter.',
+    kit: [
+      'İçinde her zaman üç limon duran hasır bir sepet',
+      '"Kendi ağaçlarımızdan" diye anlatılan bir şişe zeytinyağı',
+      'Kırışıklığı stil sayılan keten bir gömlek',
+      'Büyük şehirden bahsedilince takınılacak hafif bir yüz ifadesi',
+    ],
+    steps: [
+      'Büyük şehir konuşulunca "Ben artık o trafiğe dönemem" de. Pazartesi sabahı o trafiğe dönersin.',
+      'Kışın boş sahilin fotoğrafını paylaş ve altına "Asıl Ege kışın" yaz.',
+      'Her yemekte zeytinyağının hangi ağaçtan geldiğini anlat. Ağaçlardan adlarıyla bahset.',
+      'Pazarda satıcıyla adıyla selamlaş. Adını o gün öğrenmiş olman sorun değil.',
+      'Her buluşmaya yirmi dakika geç kal ve "Burada zaman başka akıyor" de.',
+      'Köpeğin yoksa sokaktaki köpeklerden birine bir isim ver ve ondan "bizim oğlan" diye bahset.',
+    ],
+    phrases: [
+      'Burada insanlar hâlâ selamlaşıyor.',
+      'Ben artık büyük şehirde yaşayamam.',
+      'Kışın burası bambaşka.',
+      'Bu domates başka, şehirdekiyle karıştırma.',
+    ],
+    risks: [
+      'Kasabadaki tek açık kafenin kışın kapalı olması.',
+      'Yerel birinin gülümseyerek "Siz yazlıkçısınız, değil mi?" diye sorması.',
+      'Paylaştığın sahil fotoğrafının geçen yaz çekildiğinin anlaşılması.',
+      'Kombi bozulunca en yakın ustanın kırk kilometre uzakta olması.',
+    ],
+  },
 ];
