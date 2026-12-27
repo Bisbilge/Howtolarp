@@ -2078,4 +2078,36 @@ module.exports = [
       'Kombi bozulunca en yakın ustanın kırk kilometre uzakta olması.',
     ],
   },
+  {
+    title: 'Bilgi Yarışması Uzmanı Nasıl Larplanır?',
+    category: 'Zeka & Kültür',
+    difficulty: 2,
+    summary: 'Ekrandaki yarışmacıdan yarım saniye önce cevabı bağır. Bilgi yarışması larpında doğru bilmen gerekmez; herkesten önce emin görünmen yeter.',
+    kit: [
+      'Koltuğun ekranı en iyi gören köşesi',
+      'Seçenekler okunurken çıkarılan bir "Hmm, bunu biliyorum"',
+      'Ezberlenmiş birkaç başkent, iki nehir ve bir meşhur tarih',
+      'Yanlış bilince söylenecek bir "Ben de onu diyecektim"',
+    ],
+    steps: [
+      'Yarışmacı düşünürken ekrana "B, kesin B" de. Cevap C çıkarsa "Ben C demiştim" de; ilk söylediğini kimse hatırlamaz.',
+      'Seçenekler okunmadan bir cevap söyle. Tutarsa haftalarca anlat, tutmazsa sessizce çay koymaya kalk.',
+      'Joker kullanan yarışmacıya "Bunda da mı joker" diye iç çek.',
+      'Büyük ödül sorusunda "Ben olsam çekilirdim" de. Asla çekilmezsin.',
+      'Yılbaşı akşamı ailene bilgi yarışması kur ve soruları sen sor. Sorular, cevabını bildiklerinden seçilsin.',
+      'Bilmediğin bir soruda "Bu soru hatalı, iki cevap da doğru aslında" de.',
+    ],
+    phrases: [
+      'Bunu herkes bilir ya.',
+      'Seçenekleri görünce hatırladım.',
+      'Ben o yarışmaya katılsam bu soruyu geçerdim.',
+      'Joker hakkını çok erken harcadı.',
+    ],
+    risks: [
+      'Ailenin seni gerçekten bir yarışmaya başvurtması.',
+      'Telefon jokerinde aranan kişinin sen olman.',
+      '"Kesin" dediğin başkentin o ülkenin sadece en büyük şehri çıkması.',
+      'Kendi hazırladığın aile yarışmasında kendi sorunu yanlış cevaplamak.',
+    ],
+  },
 ];
