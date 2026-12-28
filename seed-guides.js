@@ -2110,4 +2110,36 @@ module.exports = [
       'Kendi hazırladığın aile yarışmasında kendi sorunu yanlış cevaplamak.',
     ],
   },
+  {
+    title: 'Tiyatro Sever Nasıl Larplanır?',
+    category: 'Sanat & Estetik',
+    difficulty: 3,
+    summary: 'Perde kapanınca herkesten önce ayağa kalk. Tiyatro sever larpında oyunu anlaman gerekmez; arada "Metin çok güçlü" demen yeter.',
+    kit: [
+      'Çantada katlanmadan saklanan bir broşür',
+      'Siyah, boğazlı bir kazak',
+      'Perde arası için hazır bir "İkinci perde daha iyi olacak"',
+      'Yıllar önce gidilmiş bir festivalin bileti',
+    ],
+    steps: [
+      'Oyun biter bitmez ayağa kalk ve alkışla. Herkes oturduğunda sen hâlâ ayakta ol.',
+      'Perde arasında fuayede broşürü aç ve yönetmenin adını yüksek sesle oku.',
+      'Fikrin sorulursa "Metin çok güçlü ama sahneleme biraz cesur" de.',
+      'Oyunculardan birinin adını öğren ve "Onu ilk oyunundan beri izliyorum" de.',
+      'Komik yerlerde herkesten yarım saniye sonra gül. Düşünerek güldüğün belli olsun.',
+      'Çıkışta "Bunu bir de orijinal dilinde izlemek lazım" de.',
+    ],
+    phrases: [
+      'Sahne tasarımı çok sade ama etkiliydi.',
+      'Dördüncü duvarı çok güzel yıktılar.',
+      'Oyuncunun enerjisi bütün salona geçti.',
+      'Ben ön sıralara oturmam, bütünü görmek isterim.',
+    ],
+    risks: [
+      'Seyirciden birinin sahneye çağrılması ve o kişinin sen olman.',
+      'Perde arası sanıp ayağa kalkmak ve oyunun devam etmesi.',
+      'Telefon ekranının ışığının karanlık salonu aydınlatması.',
+      'Birinin "Sonunu nasıl yorumladın?" diye sorması.',
+    ],
+  },
 ];
