@@ -2142,4 +2142,36 @@ module.exports = [
       'Birinin "Sonunu nasıl yorumladın?" diye sorması.',
     ],
   },
+  {
+    title: 'Ocakta Spora Başlayacak Biri Nasıl Larplanır?',
+    category: 'Spor & Sağlık',
+    difficulty: 1,
+    summary: 'Aralığın son haftası yeni tayt al, üyelik fiyatlarını karşılaştır ve "Ocakta başlıyorum" de. Bu larpta spora başlaman gerekmez; başlayacağını herkese duyurman yeter.',
+    kit: [
+      'Etiketi hâlâ üzerinde duran yeni bir spor çantası',
+      'Telefonda indirilmiş üç antrenman uygulaması',
+      'Buzdolabının kapağına yapıştırılmış haftalık bir program',
+      'Her yılbaşı tazelenen bir "Bu sefer farklı"',
+    ],
+    steps: [
+      'Yılbaşından önceki hafta üç ayrı salonu gez ve fiyat al. Hiçbirine yazılma; "Ocakta kampanya yapıyorlarmış" de.',
+      'Yılbaşı sofrasında son dilimi alırken "Zaten pazartesi başlıyorum" de.',
+      'Programı çok detaylı hazırla: pazartesi üst vücut, salı bacak, çarşamba dinlenme. En çok uyduğun gün çarşamba olsun.',
+      'Yeni ayakkabıların fotoğrafını "Yeni yıl, yeni ben" diye paylaş.',
+      'Ocağın ilk pazartesi yağmur yağarsa "Hava açınca başlarım" de.',
+      'Şubatta biri sorarsa "Artık evde çalışıyorum" de.',
+    ],
+    phrases: [
+      'Bu sefer farklı.',
+      'Ocakta başlıyorum, kesin.',
+      'Önce ekipmanı tamamlayayım.',
+      'Ben aslında eskiden çok sporcuydum.',
+    ],
+    risks: [
+      'Geçen yılki "Ocakta başlıyorum" paylaşımının anı olarak karşına çıkması.',
+      'Bir arkadaşının "Pazartesi beraber gidelim" demesi.',
+      'Salonun ocak kampanyasının aralıktaki fiyattan pahalı çıkması.',
+      'Spor çantasının şubatta hâlâ etiketiyle kapının arkasında durması.',
+    ],
+  },
 ];
