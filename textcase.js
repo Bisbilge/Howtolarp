@@ -38,6 +38,7 @@ japandi
 deadline brief align offline
 sticker gif
 adagio
+spoiler
 `.trim().split(/\s+/));
 
 const TR_ONLY = /[çğıöşüÇĞİÖŞÜ]/;

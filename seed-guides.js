@@ -2174,4 +2174,36 @@ module.exports = [
       'Spor çantasının şubatta hâlâ etiketiyle kapının arkasında durması.',
     ],
   },
+  {
+    title: 'Dizi Uzmanı Nasıl Larplanır?',
+    category: 'İnternet Kültürü',
+    difficulty: 2,
+    summary: 'Her dizi için "İlk sezonu iyiydi" de, hiçbirini bitirme. Dizi uzmanı larpında dizileri izlemen gerekmez; özet videolarını izlemen yeter.',
+    kit: [
+      'Uygulamada yarıda bırakılmış on iki dizi',
+      'İzlemiş gibi anlatılacak üç sezon finali',
+      'Ezberlenmiş birkaç kelime: binge, sezon finali, yan karakter',
+      'Spoiler vermemek için hazır bir "Söylemiyorum ama izle"',
+    ],
+    steps: [
+      'Herkesin konuştuğu dizi için "İlk sezonu iyiydi, sonra düştü" de. Kaç sezon olduğunu önceden kontrol et.',
+      'Yılbaşı tatili için "Bu hafta beş dizi bitireceğim" diye bir liste yap. Listeyi hazırlamak tatilin yarısını alsın.',
+      'Özet videolarını bir buçuk hızda izle ve "Dün gece bitirdim" de.',
+      'Bir dizi öneren arkadaşına "Onun bir de uyarlandığı dizi var, o daha iyi" de.',
+      'Yan karakterlerden birinin adını öğren ve "Asıl hikaye onunki" de.',
+      'Spoiler isteyen olursa sadece "Üçüncü bölümü bekle" de. Her dizide üçüncü bölümde bir şey olur.',
+    ],
+    phrases: [
+      'Bu dizi bir sezon fazla uzamış.',
+      'Finali biraz aceleye getirmişler.',
+      'Ben genelde altyazılı izlerim.',
+      'Söylemiyorum, sadece izle.',
+    ],
+    risks: [
+      'Birinin "Kaçıncı bölümdesin?" diye sorması.',
+      'İzleme geçmişinin herkesin göreceği bir ekranda açık kalması.',
+      '"Bitirdim" dediğin diziyi arkadaşınla birlikte açınca kaldığın yerin ilk sezon çıkması.',
+      'Tartışmanın ortasında diziyi başka bir diziyle karıştırmak.',
+    ],
+  },
 ];
