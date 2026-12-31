@@ -2206,4 +2206,36 @@ module.exports = [
       'Tartışmanın ortasında diziyi başka bir diziyle karıştırmak.',
     ],
   },
+  {
+    title: 'Yılbaşı Sofrası Kuran Ev Sahibi Nasıl Larplanır?',
+    category: 'Diğer',
+    difficulty: 3,
+    summary: 'Masaya on iki çeşit koy, hepsine "ufak tefek şeyler" de. Ev sahibi larpında her şeyi kendin yapman gerekmez; mutfak kapısını kapalı tutman yeter.',
+    kit: [
+      'Kocaman bir kâse Rus salatası (yılbaşı sofrasının değişmez üyesi)',
+      'Siparişle gelen yemeklerin aktarıldığı kendi tabakların',
+      'Bütün gece kapalı duran bir mutfak kapısı',
+      'Her övgüye hazır bir "Aa, çok basit aslında"',
+    ],
+    steps: [
+      'Siparişle gelen yemekleri kendi tabaklarına aktar, paketleri hemen apartmanın çöpüne indir.',
+      'Kapı çalınca önlüğü yeni çıkarmış gibi ellerini kurula.',
+      'Her tabak övüldüğünde "Annemin tarifi" de. Annen o tarifi hiç duymamış olabilir.',
+      'Rus salatasının sırrını soranlara "Mayonezi kendim yapıyorum" de. Kavanoz dolabın en arkasında dursun.',
+      'Gece yarısına on dakika kala herkesi salona topla ve geri sayımı sen başlat.',
+      'Misafirler giderken herkese küçük bir paket yemek ver. Fazla sipariş ettiğin böylece anlaşılmaz.',
+    ],
+    phrases: [
+      'Ufak tefek şeyler hazırladım.',
+      'Hiç zahmet olmadı, inanın.',
+      'Rus salatası olmadan yılbaşı olmaz.',
+      'Seneye hindi de yapacağım.',
+    ],
+    risks: [
+      'Bir misafirin mutfağa su almaya girmesi.',
+      'Kuryenin gecikmiş ikinci siparişle 23.50\'de zile basması.',
+      'Tarifi isteyen birine adım adım anlatmak zorunda kalmak.',
+      'Fırının bütün gün hiç açılmadığının fark edilmesi.',
+    ],
+  },
 ];
