@@ -2238,4 +2238,36 @@ module.exports = [
       'Fırının bütün gün hiç açılmadığının fark edilmesi.',
     ],
   },
+  {
+    title: 'Verimlilik Uzmanı Nasıl Larplanır?',
+    category: 'Kariyer & İş',
+    difficulty: 2,
+    summary: 'Yılın ilk günü yeni bir ajanda al ve hedeflerini renkli kalemlerle yaz. Verimlilik larpında işleri bitirmen gerekmez; işleri düzenlemen yeter.',
+    kit: [
+      'Yılın ilk günü alınmış, yalnızca ilk haftası dolu bir ajanda',
+      'Dört renk kalem ve bir deste renkli yapışkan not',
+      'Telefonda üç ayrı yapılacaklar listesi uygulaması',
+      'Ezberlenmiş üç kavram: pomodoro, inbox zero, derin çalışma',
+    ],
+    steps: [
+      '1 Ocak sabahı yeni yılın hedeflerini yaz. Listeyi süslemek öğlene kadar sürsün.',
+      'Her işe başlamadan önce yirmi beş dakikalık bir sayaç kur. Sayaç çalışırken masanı düzenle.',
+      'Yapılacaklar listesini her sabah baştan yaz. Dünkü maddeler bugün de listede olsun.',
+      'Toplantıda "Bunu bir sisteme oturtalım" de. Sistemi kurmak bir sonraki toplantının konusu olsun.',
+      'E-posta kutunu sıfırlamak için her şeyi tek seferde arşivle ve bunu gururla paylaş.',
+      'Verimlilik videolarını izlediğin saatleri de çalışma saatine say.',
+    ],
+    phrases: [
+      'Önce sistemi kurmak lazım.',
+      'Ben zaman bloklarıyla çalışıyorum.',
+      'Önemli olan meşgul olmak değil, odaklı olmak.',
+      'Bu maddeyi yarına taşıyorum.',
+    ],
+    risks: [
+      'Ocak ortasında ajandanın ikinci haftadan sonrasının bomboş görülmesi.',
+      'Topluca arşivlediğin e-postalardan birinin yöneticinden gelmiş olması.',
+      'Birinin "Peki bu hafta ne bitirdin?" diye sorması.',
+      'Üç uygulamadaki listelerin birbirini tutmaması.',
+    ],
+  },
 ];

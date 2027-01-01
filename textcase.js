@@ -39,6 +39,7 @@ deadline brief align offline
 sticker gif
 adagio
 spoiler
+inbox
 `.trim().split(/\s+/));
 
 const TR_ONLY = /[çğıöşüÇĞİÖŞÜ]/;
