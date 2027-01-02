@@ -2270,4 +2270,36 @@ module.exports = [
       'Üç uygulamadaki listelerin birbirini tutmaması.',
     ],
   },
+  {
+    title: 'Dijital Detoks Yapan Biri Nasıl Larplanır?',
+    category: 'Yaşam Tarzı',
+    difficulty: 2,
+    summary: 'Sosyal medyayı bıraktığını sosyal medyada duyur. Dijital detoks larpında telefonu bırakman gerekmez; bıraktığını herkese anlatman yeter.',
+    kit: [
+      'Veda paylaşımı için seçilmiş, içinde hiç telefon görünmeyen bir doğa fotoğrafı',
+      'Raporunu kimseye göstermeyeceğin bir ekran süresi uygulaması',
+      'Telefonun yerine elde taşınan, kalın kapaklı bir kitap',
+      'Telefonu "uzağa" koymak için odanın öbür ucundaki bir raf',
+    ],
+    steps: [
+      'Yeni yılın ikinci günü "Bir süre buralarda yokum" diye paylaşım yap. Kaç beğeni aldığına saat başı bak.',
+      'Uygulamaları silme, yalnızca ana ekrandan kaldır. Arama çubuğu hâlâ orada.',
+      'Arkadaş buluşmasında telefonunu masaya ters koy ve "Ben artık böyle yaşıyorum" de.',
+      'Biri bir haber anlatınca "Hiç haberim yok, detokstayım" de. Aslında dün gece okudun.',
+      'Telefonsuz geçirdiğin bir saati uzun uzun anlat. O saatin gece üçle dört arası olduğunu söyleme.',
+      'Detoksu bitirmek için bir gerekçe hazırla: "İş için mecbur kaldım."',
+    ],
+    phrases: [
+      'Bir süredir hiçbir şeye bakmıyorum.',
+      'İnsan gerçek hayatı unutuyor.',
+      'Bildirimleri kapattım, inanılmaz huzurlu.',
+      'Sadece mesajlara bakıyorum, o sayılmaz.',
+    ],
+    risks: [
+      'Veda paylaşımının altındaki yorumlara anında cevap vermek.',
+      'Haftalık ekran süresi raporunun bir önceki haftadan yüksek çıkması.',
+      'Detokstayken attığın story\'yi herkesin görmesi.',
+      'Bir arkadaşının "Madem detokstasın, şu an nasıl mesaj yazıyorsun?" demesi.',
+    ],
+  },
 ];
